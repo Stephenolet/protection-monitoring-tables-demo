@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "Protection Monitoring Publication Tables, Synthetic Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Base R script that builds seven report tables and two figures from fictional protection monitoring records: coverage, key indicators, concern types, people affected by sex and age, risk and response, referrals and a location summary.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "protection monitoring",
+    "humanitarian data",
+    "R",
+    "reporting",
+    "synthetic data"
+  ]
+}
